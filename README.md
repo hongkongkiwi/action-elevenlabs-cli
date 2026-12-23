@@ -366,7 +366,7 @@ The action automatically downloads the matching CLI version for your platform.
 | Project | Description |
 |---------|-------------|
 | [elevenlabs-cli](https://github.com/hongkongkiwi/elevenlabs-cli) | Main CLI repository |
-| [homebrew-elevenlabs-cli](https://github.com/hongkongkiwi/homebrew-elevenlabs-cli) | Homebrew tap |
+| [homebrew-tap](https://github.com/hongkongkiwi/homebrew-tap) | Homebrew tap |
 | [scoop-elevenlabs-cli](https://github.com/hongkongkiwi/scoop-elevenlabs-cli) | Scoop bucket |
 | [skill-elevenlabs-cli](https://github.com/hongkongkiwi/skill-elevenlabs-cli) | ClawHub skill |
 
